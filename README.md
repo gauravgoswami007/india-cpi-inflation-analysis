@@ -1,4 +1,5 @@
 # India CPI & Inflation Analysis
+![India CPI dashboard](dashboard.png)
 
 An Excel case study of India's Consumer Price Index (CPI), food inflation, inflation around the onset of COVID-19, and the relationship between crude oil prices and selected CPI categories.
 
