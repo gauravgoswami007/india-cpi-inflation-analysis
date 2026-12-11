@@ -6,7 +6,7 @@
 
 An Excel case study of India's Consumer Price Index (CPI), food inflation, inflation around the onset of COVID-19, and the relationship between crude oil prices and selected CPI categories.
 
-[Download the Excel workbook](India_CPI_Inflation_Analysis.xlsx) and open the DASHBOARD sheet for the KPI cards, charts, and summary insights.
+[Download the Excel workbook](India_CPI_Inflation_Analysis.xlsx.xlsx) and open the DASHBOARD sheet for the KPI cards, charts, and summary insights.
 
 ## Data sources
 
